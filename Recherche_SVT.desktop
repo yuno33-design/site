@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Recherche SVT — Diabète
+Comment=Ouvre le site de la recherche dans le navigateur
+Exec=/bin/bash -c 'xdg-open "$(dirname "$1")/index.html"' _ %k
+Icon=applications-internet
+Terminal=false
+Categories=Education;Science;

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recherche SVT — Diabète &amp; neurodégénérescence</title>
+  <meta name="description" content="Recherche SVT : texte structuré et figures scientifiques (schémas, tableau) extraites du travail." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="neural-bg" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <button type="button" class="skip-link" id="skip-to-main">Aller au contenu</button>
+
+  <header class="top-bar">
+    <a class="logo" href="#hero">SVT · Diabète</a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="#hero">Accueil</a>
+      <a href="#s-intro">Intro</a>
+      <a href="#s-schema">Schéma</a>
+      <a href="#s-tableau">Tableau</a>
+      <a href="#s-alzheimer">Type 3</a>
+      <a href="#s-fin">Conclusion</a>
+      <a href="#figures">Figures</a>
+    </nav>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Basculer thème clair ou sombre"></button>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-blobs" aria-hidden="true"></div>
+    <div class="hero-inner hero-inner--split">
+      <div class="hero-copy">
+        <p class="eyebrow">Sciences de la Vie et de la Terre</p>
+        <h1>Le diabète et les maladies dégénératives nerveuses</h1>
+        <p class="lede">Étude des mécanismes de la neuropathie et du déclin cognitif — contenu rédigé pour la lecture web, avec les <strong>illustrations scientifiques</strong> du rapport.</p>
+        <div class="hero-meta">
+          <span><strong>BOUFATHAL KARAM</strong> · <strong>BISSAIN TAHA</strong></span>
+          <span>1<sup>re</sup> année Bac · Sciences expérimentales · 2025/2026</span>
+        </div>
+        <a class="cta" href="#s-intro">Lire la recherche</a>
+      </div>
+      <div class="hero-mosaic" aria-label="Aperçu des figures scientifiques">
+        <button type="button" class="mosaic-card mosaic-a zoomable" data-full="assets/figure-nerf-conduction.png" aria-label="Agrandir le schéma de conduction nerveuse">
+          <img src="assets/figure-nerf-conduction.png" width="400" height="194" alt="" decoding="async" />
+          <span>Conduction nerveuse</span>
+        </button>
+        <button type="button" class="mosaic-card mosaic-b zoomable" data-full="assets/figure-diabete-type3.png" aria-label="Agrandir le schéma diabète de type 3">
+          <img src="assets/figure-diabete-type3.png" width="320" height="124" alt="" decoding="async" />
+          <span>Diabète type 3</span>
+        </button>
+        <button type="button" class="mosaic-card mosaic-c zoomable" data-full="assets/figure-table-neuropathies.png" aria-label="Agrandir le tableau des neuropathies">
+          <img src="assets/figure-table-neuropathies.png" width="360" height="151" alt="" decoding="async" />
+          <span>Tableau clinique</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <main id="main" tabindex="-1">
+    <article class="stream">
+      <section id="s-intro" class="block reveal">
+        <div class="block-tag">01</div>
+        <div class="block-body prose-block">
+          <h2>Introduction</h2>
+          <p>Le diabète sucré est une pathologie métabolique liée à un défaut de régulation de la glycémie. Si l’on connaît bien ses effets sur le cœur ou les reins, son impact sur le <strong>système nerveux</strong> est l’une des complications les plus redoutables. Cette recherche explore comment l’hyperglycémie chronique transforme une maladie métabolique en une véritable pathologie neurodégénérative.</p>
+
+          <h2 class="h2-sub">Mécanismes de la dégénérescence nerveuse</h2>
+          <p class="lead-in">Au niveau cellulaire (SVT), <strong>trois processus majeurs</strong> détruisent les neurones. Parmi eux, les mécanismes suivants sont détaillés dans le rapport :</p>
+
+          <div class="mech-grid">
+            <article class="mech-card">
+              <h3>A. Voie des polyols et stress osmotique</h3>
+              <p>Lorsque le taux de glucose est trop élevé, une enzyme (l’<strong>aldose réductase</strong>) transforme le glucose en <strong>sorbitol</strong>. Le sorbitol ne traverse pas facilement les membranes cellulaires et s’accumule dans le neurone, créant un appel d’eau qui fait gonfler et éclater la cellule.</p>
+            </article>
+            <article class="mech-card">
+              <h3>B. Micro-angiopathie (vasa nervorum)</h3>
+              <p>Les nerfs sont nourris par de fins capillaires appelés <em>vasa nervorum</em>. Le sucre en excès endommage ces parois, réduisant l’apport en oxygène (O<sub>2</sub>). Le nerf souffre d’hypoxie et finit par dégénérer.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="s-schema" class="block reveal alt">
+        <div class="block-tag">02</div>
+        <div class="block-body">
+          <h2>Schéma — conduction nerveuse</h2>
+          <p class="block-intro">Figure scientifique du rapport : nerf normal (influx rapide) versus neuropathie (influx bloqué, stress oxydatif / sorbitol).</p>
+          <figure class="figure-card">
+            <button type="button" class="figure-frame zoomable" data-full="assets/figure-nerf-conduction.png" aria-label="Agrandir le schéma nerf">
+              <img src="assets/figure-nerf-conduction.png" width="1241" height="600" alt="Schéma : influx rapide sur nerf normal à gauche ; influx bloqué, démyélinisation et stress oxydatif à droite." loading="lazy" decoding="async" />
+            </button>
+            <figcaption>Schéma scientifique : impact de l’hyperglycémie sur la conduction nerveuse</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="s-tableau" class="block reveal">
+        <div class="block-tag">03</div>
+        <div class="block-body">
+          <h2>Types de neuropathies diabétiques</h2>
+          <p class="block-intro">Tableau synthétique du document (figure extraite du PDF, pas la page entière).</p>
+          <figure class="figure-card">
+            <button type="button" class="figure-frame zoomable" data-full="assets/figure-table-neuropathies.png" aria-label="Agrandir le tableau des neuropathies">
+              <img src="assets/figure-table-neuropathies.png" width="1241" height="520" alt="Tableau : types d’atteinte, localisation, manifestations cliniques." loading="lazy" decoding="async" />
+            </button>
+            <figcaption>Tableau — section 3 du rapport</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="s-alzheimer" class="block reveal alt">
+        <div class="block-tag">04</div>
+        <div class="block-body">
+          <h2>Le lien avec Alzheimer : le « diabète de type 3 »</h2>
+          <div class="prose-inline">
+            <p>Les recherches récentes montrent que le cerveau des patients diabétiques présente des similitudes avec celui des patients atteints d’<strong>Alzheimer</strong>. L’insulino-résistance cérébrale empêche les neurones d’utiliser le glucose comme carburant, favorisant l’accumulation de protéines toxiques (plaques amyloïdes).</p>
+          </div>
+          <figure class="figure-card figure-single">
+            <button type="button" class="figure-frame zoomable" data-full="assets/figure-diabete-type3.png" aria-label="Agrandir le schéma diabète de type 3">
+              <img src="assets/figure-diabete-type3.png" width="1241" height="480" alt="Schéma : Cerveau relié par une flèche à un encadré diabète de type 3, avec résistance à l’insuline cérébrale et accumulation de plaques amyloïdes." loading="lazy" decoding="async" />
+            </button>
+            <figcaption>Modèle de transition : du diabète métabolique à la neurodégénérescence centrale</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="s-fin" class="block reveal">
+        <div class="block-tag">05</div>
+        <div class="block-body prose-block">
+          <h2>Conclusion et prévention</h2>
+          <blockquote class="conclusion-callout">
+            <p>La clé de la protection nerveuse réside dans le maintien de l’homéostasie glycémique. Pour un élève de 1<sup>re</sup> bac, il est essentiel de comprendre que la régulation hormonale (insuline/glucagon) n’est pas qu’un schéma théorique, mais la <em>condition sine qua non</em> de l’intégrité nerveuse.</p>
+          </blockquote>
+          <p class="fin-note"><em>Fin du rapport de recherche SVT — 2026</em></p>
+        </div>
+      </section>
+    </article>
+
+    <section id="figures" class="galerie galerie--figures reveal" aria-labelledby="figures-title">
+      <div class="galerie-head">
+        <h2 id="figures-title">Figures scientifiques du rapport</h2>
+        <p class="galerie-sub">Uniquement les illustrations du travail — cliquez pour agrandir.</p>
+      </div>
+      <div class="galerie-strip" role="list">
+        <button type="button" class="thumb zoomable" data-full="assets/figure-nerf-conduction.png" aria-label="Schéma conduction nerveuse">
+          <img src="assets/figure-nerf-conduction.png" width="200" height="97" alt="" loading="lazy" /><span>Schéma</span>
+        </button>
+        <button type="button" class="thumb zoomable" data-full="assets/figure-table-neuropathies.png" aria-label="Tableau neuropathies">
+          <img src="assets/figure-table-neuropathies.png" width="200" height="84" alt="" loading="lazy" /><span>Tableau</span>
+        </button>
+        <button type="button" class="thumb zoomable" data-full="assets/figure-diabete-type3.png" aria-label="Schéma diabète type 3">
+          <img src="assets/figure-diabete-type3.png" width="200" height="77" alt="" loading="lazy" /><span>Type 3</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Recherche SVT — texte intégral + figures scientifiques du rapport · 2026</p>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" aria-modal="true" aria-label="Image agrandie">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fermer">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
